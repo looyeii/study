@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "url": "https://looyeii.github.io/study/course-1.1.0.apk",
+  "description": "新增联网检查更新功能",
+  "sha256": "A6D0AD3C29B900BABA3D88F98F4E67A9E60D22FA440538D41137E8A9FDDD6E40"
+}
