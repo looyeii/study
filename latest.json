@@ -1,7 +1,15 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.1",
-  "url": "https://looyeii.github.io/study/course-1.1.1.apk",
-  "description": "内置默认更新地址，支持切换自定义地址。医学心理学新增题源和题型多选，精简刷题页面，作答后自动展开解析。新增 QQ 联系方式，移除点击蓝色闪光和雨课堂快捷入口。",
-  "sha256": "1ECB9F09B5DE90715B3B78EA31449FD795F43251163C2EB13C3BC593F0994CE2"
+  "versionCode": 5,
+  "versionName": "1.1.2",
+  "url": "https://looyeii.github.io/study/course-1.1.2.apk",
+  "description": "支持增量更新、暂停与断点续传，显示实时下载速度和预计剩余时间。安装 1.1.2 后，后续更新可使用这些功能。",
+  "sha256": "9FCD5BF297E7925DFD7601164BD4CC8EC3932641D6342F98BC896D8B67548622",
+  "size": 58905274,
+  "delta": {
+    "fromCode": 4,
+    "fromSha256": "1ECB9F09B5DE90715B3B78EA31449FD795F43251163C2EB13C3BC593F0994CE2",
+    "url": "https://looyeii.github.io/study/course-1.1.1-to-1.1.2.patch",
+    "sha256": "A4713EBF8F9AAF6C81346A462693CB3BA8B0ED7CFED17F4E54C002E556D87C26",
+    "size": 34308
+  }
 }
