@@ -1,15 +1,15 @@
 {
-  "versionCode": 10,
-  "versionName": "2.0.2",
-  "url": "https://looyeii.github.io/study/course-2.0.2.apk",
-  "description": "医学遗传学讲义新增分色标题框、例题卡片和独立的深色「例题」标签，适配明暗主题。",
-  "sha256": "1B585A4509B7CDBFBE61FDD167DE22ABFA2DE8BB9856B49E7C965E5D31CA3379",
-  "size": 69452971,
+  "versionCode": 13,
+  "versionName": "2.2.0",
+  "url": "https://looyeii.github.io/study/course-2.2.0.apk",
+  "description": "新增手机本地题库，支持 Word、PDF、图片、网址和粘贴导入。扫描件和图片可离线识别，支持预览核对、编辑、刷题及导出分享。优化遗传学目录与讲义。",
+  "sha256": "734DAF53FB3C44C2DF6399CAA93B3E4EB530BB46ECA21698D9BFC9CB2A45E7AD",
+  "size": 76204048,
   "delta": {
-    "fromCode": 9,
-    "fromSha256": "B9FE4C44FDCF79863FFB79A8DC449D053CACD636599298FE269FDBCE2663DC3D",
-    "url": "https://looyeii.github.io/study/course-2.0.1-to-2.0.2.patch",
-    "sha256": "EB961516985656CCE75066A45CA7380E13A706C7275AEF8BF2771FB3249CE4B4",
-    "size": 69388
+    "fromCode": 10,
+    "fromSha256": "1B585A4509B7CDBFBE61FDD167DE22ABFA2DE8BB9856B49E7C965E5D31CA3379",
+    "url": "https://looyeii.github.io/study/course-2.0.2-to-2.2.0.patch",
+    "sha256": "51CC2FB9DC1674D18A1772B3645E24E5C757FE592816FA74ACB8DF5E625CF2B7",
+    "size": 12834823
   }
 }
