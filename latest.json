@@ -1,15 +1,15 @@
 {
-  "versionCode": 8,
-  "versionName": "2.0.0",
-  "url": "https://looyeii.github.io/study/course-2.0.0.apk",
-  "description": "复习清单新增医学遗传学自学讲义，一页一章，支持目录跳转、上下章切换、掌握记录、交互计算、中英文简答、读图和往年自测。",
-  "sha256": "09B89938C389192FF84ED746439E1285A6FFA80F8B8870F329D9E7C6E4E2F668",
-  "size": 69465198,
+  "versionCode": 9,
+  "versionName": "2.0.1",
+  "url": "https://looyeii.github.io/study/course-2.0.1.apk",
+  "description": "医学遗传学首页精简为期末分值和章节目录，练习从章内进入，英文简答配中文答案。各科支持左划下一项、右划上一项。",
+  "sha256": "B9FE4C44FDCF79863FFB79A8DC449D053CACD636599298FE269FDBCE2663DC3D",
+  "size": 69452971,
   "delta": {
-    "fromCode": 6,
-    "fromSha256": "6152006820AED285234FBF34095E7998CEA5714979A44C75F47D86F4970EEEED",
-    "url": "https://looyeii.github.io/study/course-1.1.3-to-2.0.0.patch",
-    "sha256": "62A4E5B2C1FF568EE1ABCA987602835EE94C927A05BD7C00DF7C3790ECF43FE3",
-    "size": 10576351
+    "fromCode": 8,
+    "fromSha256": "09B89938C389192FF84ED746439E1285A6FFA80F8B8870F329D9E7C6E4E2F668",
+    "url": "https://looyeii.github.io/study/course-2.0.0-to-2.0.1.patch",
+    "sha256": "D6FDEF5F46FA69AAF82AF1D88950C1660FA3987C1F989DF2DEEBF5D7868CEA33",
+    "size": 16651665
   }
 }
