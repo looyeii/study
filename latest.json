@@ -1,15 +1,15 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2.0",
-  "url": "https://looyeii.github.io/study/course-2.2.0.apk",
-  "description": "新增手机本地题库，支持 Word、PDF、图片、网址和粘贴导入。扫描件和图片可离线识别，支持预览核对、编辑、刷题及导出分享。优化遗传学目录与讲义。",
-  "sha256": "734DAF53FB3C44C2DF6399CAA93B3E4EB530BB46ECA21698D9BFC9CB2A45E7AD",
-  "size": 76204048,
+  "versionCode": 14,
+  "versionName": "2.3.0",
+  "url": "https://looyeii.github.io/study/course-2.3.0.apk",
+  "description": "图片和扫描版 PDF 改用内置 PaddleOCR 移动端模型。无需联网或下载模型，优化长截图分行、选项标号与答案匹配，支持深色截图。",
+  "sha256": "F69F8589398384C62453653FE4FE66C77D366E5127A60E813C6F01653DE2D7D4",
+  "size": 88369201,
   "delta": {
-    "fromCode": 10,
-    "fromSha256": "1B585A4509B7CDBFBE61FDD167DE22ABFA2DE8BB9856B49E7C965E5D31CA3379",
-    "url": "https://looyeii.github.io/study/course-2.0.2-to-2.2.0.patch",
-    "sha256": "51CC2FB9DC1674D18A1772B3645E24E5C757FE592816FA74ACB8DF5E625CF2B7",
-    "size": 12834823
+    "fromCode": 13,
+    "fromSha256": "734DAF53FB3C44C2DF6399CAA93B3E4EB530BB46ECA21698D9BFC9CB2A45E7AD",
+    "url": "https://looyeii.github.io/study/course-2.2.0-to-2.3.0.patch",
+    "sha256": "845A5BA1A6D63F1DF89DF4D263D82531486286C7D206BC93976035D0A243120C",
+    "size": 17435046
   }
 }
