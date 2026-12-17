@@ -1,15 +1,15 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3.0",
-  "url": "https://looyeii.github.io/study/course-2.3.0.apk",
-  "description": "图片和扫描版 PDF 改用内置 PaddleOCR 移动端模型。无需联网或下载模型，优化长截图分行、选项标号与答案匹配，支持深色截图。",
-  "sha256": "F69F8589398384C62453653FE4FE66C77D366E5127A60E813C6F01653DE2D7D4",
-  "size": 88369201,
+  "versionCode": 23,
+  "versionName": "2.5.0",
+  "url": "https://looyeii.github.io/study/course-2.5.0.apk",
+  "description": "新增云端识别和多轮复核，优化图片与 PDF 分题。本地模型支持提前开启和关闭，保留导入与章节阅读状态，精简刷题及章节导航。",
+  "sha256": "ED734FDB50A8887F42211C5ED1134BBAD54F53AEF3C1B506C97C7BF9C7037AB1",
+  "size": 93694942,
   "delta": {
-    "fromCode": 13,
-    "fromSha256": "734DAF53FB3C44C2DF6399CAA93B3E4EB530BB46ECA21698D9BFC9CB2A45E7AD",
-    "url": "https://looyeii.github.io/study/course-2.2.0-to-2.3.0.patch",
-    "sha256": "845A5BA1A6D63F1DF89DF4D263D82531486286C7D206BC93976035D0A243120C",
-    "size": 17435046
+    "fromCode": 22,
+    "fromSha256": "B2029B7371DB1C7B7BB80EE6FC258B8F662D6BB0927B81ED5111C9BC3BBB1B31",
+    "url": "https://looyeii.github.io/study/course-2.4.0-to-2.5.0.patch",
+    "sha256": "4AC9800516315751D063D8839E3833D54129F6B5744270173512766CE0BEF91C",
+    "size": 25000
   }
 }
