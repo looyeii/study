@@ -1,15 +1,15 @@
 {
-  "versionCode": 23,
-  "versionName": "2.5.0",
-  "url": "https://looyeii.github.io/study/course-2.5.0.apk",
-  "description": "新增云端识别和多轮复核，优化图片与 PDF 分题。本地模型支持提前开启和关闭，保留导入与章节阅读状态，精简刷题及章节导航。",
-  "sha256": "ED734FDB50A8887F42211C5ED1134BBAD54F53AEF3C1B506C97C7BF9C7037AB1",
+  "versionCode": 24,
+  "versionName": "2.4.1",
+  "url": "https://looyeii.github.io/study/course-2.4.1.apk",
+  "description": "更新导入题库的三段声明。自动记住云端识别和复核配置，首次确认后不再重复提示。",
+  "sha256": "EE119B489A4928F74358A1AC0B3B6A184367C2A280CC1FCCD3A9902590A17FD7",
   "size": 93694942,
   "delta": {
-    "fromCode": 22,
-    "fromSha256": "B2029B7371DB1C7B7BB80EE6FC258B8F662D6BB0927B81ED5111C9BC3BBB1B31",
-    "url": "https://looyeii.github.io/study/course-2.4.0-to-2.5.0.patch",
-    "sha256": "4AC9800516315751D063D8839E3833D54129F6B5744270173512766CE0BEF91C",
-    "size": 25000
+    "fromCode": 23,
+    "fromSha256": "ED734FDB50A8887F42211C5ED1134BBAD54F53AEF3C1B506C97C7BF9C7037AB1",
+    "url": "https://looyeii.github.io/study/course-2.5.0-to-2.4.1.patch",
+    "sha256": "2302CE653C46EF0AC6A2DEDF0F21C538762D070583366F00FC0FD23E05056A20",
+    "size": 47855
   }
 }
