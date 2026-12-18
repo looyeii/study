@@ -1,15 +1,15 @@
 {
-  "versionCode": 29,
-  "versionName": "2.4.6",
-  "url": "https://looyeii.github.io/study/course-2.4.6.apk",
-  "description": "学科下载新增进度条、已下载量和实时速度。保留已下载资源，支持从本机旧版 APK 恢复匹配学科。恢复导入题库的完整声明。",
-  "sha256": "488A7BA3A727817FBBFFB3B6DB7AEF75827F3E364757CE0F039955872C2B0FCA",
-  "size": 60611269,
+  "versionCode": 30,
+  "versionName": "2.4.7",
+  "url": "https://looyeii.github.io/study/course-2.4.7.apk",
+  "description": "优化医学题库导入的答案提取、中英文题干与选项分割，新增低对比度图片增强，更新离线医学纠错和分题模型。",
+  "sha256": "D6E645B786E7DB7471A6398A8676377D4DFFB9AB87777FB1B8258F3357537132",
+  "size": 60623557,
   "delta": {
-    "fromCode": 28,
-    "fromSha256": "17F58F43066409611BEFEBB99B78C70B8B42746506EC2827FF762B669DDBE7D0",
-    "url": "https://looyeii.github.io/study/course-2.4.5-to-2.4.6.patch",
-    "sha256": "599E6BBC998DB22999AB9153FD0A3075882C394CCF88AD211D384656DE03D8CB",
-    "size": 81667
+    "fromCode": 29,
+    "fromSha256": "488A7BA3A727817FBBFFB3B6DB7AEF75827F3E364757CE0F039955872C2B0FCA",
+    "url": "https://looyeii.github.io/study/course-2.4.6-to-2.4.7.patch",
+    "sha256": "FC5DF1AEE7BD93EE50B1425643975491FCB4028AE3F8C9409EBA06FB085B1CD7",
+    "size": 6023724
   }
 }
