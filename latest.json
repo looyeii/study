@@ -1,15 +1,15 @@
 {
-  "versionCode": 24,
-  "versionName": "2.4.1",
-  "url": "https://looyeii.github.io/study/course-2.4.1.apk",
-  "description": "更新导入题库的三段声明。自动记住云端识别和复核配置，首次确认后不再重复提示。",
-  "sha256": "EE119B489A4928F74358A1AC0B3B6A184367C2A280CC1FCCD3A9902590A17FD7",
-  "size": 93694942,
+  "versionCode": 28,
+  "versionName": "2.4.5",
+  "url": "https://looyeii.github.io/study/course-2.4.5.apk",
+  "description": "学科完整包按需下载，包含复习清单、题目和配图。首次打开学科需联网，下载后可离线使用。",
+  "sha256": "17F58F43066409611BEFEBB99B78C70B8B42746506EC2827FF762B669DDBE7D0",
+  "size": 60598981,
   "delta": {
-    "fromCode": 23,
-    "fromSha256": "ED734FDB50A8887F42211C5ED1134BBAD54F53AEF3C1B506C97C7BF9C7037AB1",
-    "url": "https://looyeii.github.io/study/course-2.5.0-to-2.4.1.patch",
-    "sha256": "2302CE653C46EF0AC6A2DEDF0F21C538762D070583366F00FC0FD23E05056A20",
-    "size": 47855
+    "fromCode": 24,
+    "fromSha256": "EE119B489A4928F74358A1AC0B3B6A184367C2A280CC1FCCD3A9902590A17FD7",
+    "url": "https://looyeii.github.io/study/course-2.4.1-to-2.4.5.patch",
+    "sha256": "A36E200FA72970FDC156B979DEC8AD2AE00088CDD8A39AB721B84694A0917A87",
+    "size": 26342401
   }
 }
