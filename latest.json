@@ -1,15 +1,15 @@
 {
-  "versionCode": 28,
-  "versionName": "2.4.5",
-  "url": "https://looyeii.github.io/study/course-2.4.5.apk",
-  "description": "学科完整包按需下载，包含复习清单、题目和配图。首次打开学科需联网，下载后可离线使用。",
-  "sha256": "17F58F43066409611BEFEBB99B78C70B8B42746506EC2827FF762B669DDBE7D0",
-  "size": 60598981,
+  "versionCode": 29,
+  "versionName": "2.4.6",
+  "url": "https://looyeii.github.io/study/course-2.4.6.apk",
+  "description": "学科下载新增进度条、已下载量和实时速度。保留已下载资源，支持从本机旧版 APK 恢复匹配学科。恢复导入题库的完整声明。",
+  "sha256": "488A7BA3A727817FBBFFB3B6DB7AEF75827F3E364757CE0F039955872C2B0FCA",
+  "size": 60611269,
   "delta": {
-    "fromCode": 24,
-    "fromSha256": "EE119B489A4928F74358A1AC0B3B6A184367C2A280CC1FCCD3A9902590A17FD7",
-    "url": "https://looyeii.github.io/study/course-2.4.1-to-2.4.5.patch",
-    "sha256": "A36E200FA72970FDC156B979DEC8AD2AE00088CDD8A39AB721B84694A0917A87",
-    "size": 26342401
+    "fromCode": 28,
+    "fromSha256": "17F58F43066409611BEFEBB99B78C70B8B42746506EC2827FF762B669DDBE7D0",
+    "url": "https://looyeii.github.io/study/course-2.4.5-to-2.4.6.patch",
+    "sha256": "599E6BBC998DB22999AB9153FD0A3075882C394CCF88AD211D384656DE03D8CB",
+    "size": 81667
   }
 }
