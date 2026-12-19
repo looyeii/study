@@ -1,15 +1,15 @@
 {
-  "versionCode": 31,
-  "versionName": "2.4.8",
-  "url": "https://looyeii.github.io/study/course-2.4.8.apk",
-  "description": "新增 DeepSeek 独立云端识别通道，图片按题校验和异常重识别，未修复题目保留原图；Word 并行本地分题与两次针对性修正，支持可选深度思考和 AI 图文解析。",
-  "sha256": "C4F9B5440DE65DC06FD73F15C7B1A290C9EB7ED2D12DD52B1113D1E481D35C7B",
-  "size": 60648435,
+  "versionCode": 32,
+  "versionName": "2.4.9",
+  "url": "https://looyeii.github.io/study/course-2.4.9.apk",
+  "description": "后台扫描与识别，进度条与预计剩余时间，新增关于识别架构与原理。",
+  "sha256": "C0882AD0FB40A94639B3E6D72E26CE44869F02AAF31D1139119F9D9FACB6F1E5",
+  "size": 60656785,
   "delta": {
-    "fromCode": 30,
-    "fromSha256": "D6E645B786E7DB7471A6398A8676377D4DFFB9AB87777FB1B8258F3357537132",
-    "url": "https://looyeii.github.io/study/course-2.4.7-to-2.4.8.patch",
-    "sha256": "B4D06CA52310860E338B377D904D011B29CD3C16E045C83ADC33137D44D2A0AD",
-    "size": 126019
+    "fromCode": 31,
+    "fromSha256": "C4F9B5440DE65DC06FD73F15C7B1A290C9EB7ED2D12DD52B1113D1E481D35C7B",
+    "url": "https://looyeii.github.io/study/course-2.4.8-to-2.4.9.patch",
+    "sha256": "740FDB1F4633ADDE8CFADD345C55C8B24F9AD10B212111D9673A6C22762D1FD3",
+    "size": 121829
   }
 }
