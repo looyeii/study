@@ -1,15 +1,15 @@
 {
-  "versionCode": 56,
-  "versionName": "3.0.1",
-  "url": "https://looyeii.github.io/study/course-3.0.1.apk",
-  "description": "优化学习进度同步、答题记录和本地题库管理。",
-  "sha256": "7FF5A31F93A056D8C7E18E113A4797ECAF8C7EEB6556564EBF0DD5134FC51A98",
-  "size": 50986590,
+  "versionCode": 57,
+  "versionName": "3.1.0",
+  "url": "https://looyeii.github.io/study/course-3.1.0.apk",
+  "description": "优化跨端题库与学习进度同步，改进练习页面和学科切换体验。",
+  "sha256": "DA0B3E8003446E876B1F54ABC1BB5FF15B7E8406C2B8DAEA97676C3884C3AF7C",
+  "size": 50998878,
   "delta": {
-    "fromCode": 55,
-    "fromSha256": "5876EB4AABFC67109888A6899E274C2AC0703B7D6944426E710BCC3F76B99DC0",
-    "url": "https://looyeii.github.io/study/course-3.0.0-to-3.0.1.patch",
-    "sha256": "08DD5BBE145AB3A7AD9D46AE0D9BA85FCC2EE7B0E8FCBCC927B02E2EDDCC7EFB",
-    "size": 76721
+    "fromCode": 56,
+    "fromSha256": "7FF5A31F93A056D8C7E18E113A4797ECAF8C7EEB6556564EBF0DD5134FC51A98",
+    "url": "https://looyeii.github.io/study/course-3.0.1-to-3.1.0.patch",
+    "sha256": "74CC9291FB582B3E5A0CC003AE823AB25B261148002CE63B88DE180DA43D44A6",
+    "size": 167161
   }
 }
