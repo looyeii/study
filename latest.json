@@ -1,15 +1,15 @@
 {
-  "versionCode": 58,
-  "versionName": "3.2.0",
-  "url": "https://looyeii.github.io/study/course-3.2.0.apk",
-  "description": "优化医学心理学题库的题源和题型筛选，改进医学英语复习体验。",
-  "sha256": "3CD860527AD66B9ABBD539F6AD31E462EC2D8852AE28BD52493FA1C9B04858E6",
-  "size": 50998878,
+  "versionCode": 59,
+  "versionName": "3.2.1",
+  "url": "https://looyeii.github.io/study/course-3.2.1.apk",
+  "description": "修复跨端题库与学习进度同步问题，优化云端服务加载。",
+  "sha256": "F4B46D81AC01BB4DF3A0FFFE273A76E4C4C9709C8EC0FED462222F20D059D315",
+  "size": 51023543,
   "delta": {
-    "fromCode": 57,
-    "fromSha256": "DA0B3E8003446E876B1F54ABC1BB5FF15B7E8406C2B8DAEA97676C3884C3AF7C",
-    "url": "https://looyeii.github.io/study/course-3.1.0-to-3.2.0.patch",
-    "sha256": "5F60E6724615505DAE2A97919F720F0906633014EE7402CA88FAB95CDCEE72C0",
-    "size": 112849
+    "fromCode": 58,
+    "fromSha256": "3CD860527AD66B9ABBD539F6AD31E462EC2D8852AE28BD52493FA1C9B04858E6",
+    "url": "https://looyeii.github.io/study/course-3.2.0-to-3.2.1.patch",
+    "sha256": "C3C3A2BF7959FED1020652FA634F4A7AADB37B613C08428710BE51B353012CFA",
+    "size": 121011
   }
 }
