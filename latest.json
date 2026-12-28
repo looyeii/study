@@ -1,15 +1,15 @@
 {
-  "versionCode": 59,
-  "versionName": "3.2.1",
-  "url": "https://looyeii.github.io/study/course-3.2.1.apk",
-  "description": "修复跨端题库与学习进度同步问题，优化云端服务加载。",
-  "sha256": "F4B46D81AC01BB4DF3A0FFFE273A76E4C4C9709C8EC0FED462222F20D059D315",
-  "size": 51023543,
+  "versionCode": 61,
+  "versionName": "3.3.0",
+  "url": "https://looyeii.github.io/study/course-3.3.0.apk",
+  "description": "新增原生离线 OCR 识别引擎，更新医学心理学课程资源。",
+  "sha256": "43DC5A60187BCE9549ED0844A8FA3844D226F92AFAA71343AE2AF9F95849664A",
+  "size": 72331062,
   "delta": {
-    "fromCode": 58,
-    "fromSha256": "3CD860527AD66B9ABBD539F6AD31E462EC2D8852AE28BD52493FA1C9B04858E6",
-    "url": "https://looyeii.github.io/study/course-3.2.0-to-3.2.1.patch",
-    "sha256": "C3C3A2BF7959FED1020652FA634F4A7AADB37B613C08428710BE51B353012CFA",
-    "size": 121011
+    "fromCode": 59,
+    "fromSha256": "F4B46D81AC01BB4DF3A0FFFE273A76E4C4C9709C8EC0FED462222F20D059D315",
+    "url": "https://looyeii.github.io/study/course-3.2.1-to-3.3.0.patch",
+    "sha256": "5E5E0F4DE1CC9789926C2E1A1087BD2620EE7A1CF83369D920DFB2F8C43615EA",
+    "size": 38478918
   }
 }
