@@ -1,15 +1,15 @@
 {
-  "versionCode": 61,
-  "versionName": "3.3.0",
-  "url": "https://looyeii.github.io/study/course-3.3.0.apk",
-  "description": "新增原生离线 OCR 识别引擎，更新医学心理学课程资源。",
-  "sha256": "43DC5A60187BCE9549ED0844A8FA3844D226F92AFAA71343AE2AF9F95849664A",
-  "size": 72331062,
+  "versionCode": 63,
+  "versionName": "3.3.2",
+  "url": "https://looyeii.github.io/study/course-3.3.2.apk",
+  "description": "优化学科切换和本地导题界面，更新生理学题库。",
+  "sha256": "30C23C4BF44F65ABE3645216AC3D4F63877047526359AA3729A14FBF22D88FF3",
+  "size": 72339254,
   "delta": {
-    "fromCode": 59,
-    "fromSha256": "F4B46D81AC01BB4DF3A0FFFE273A76E4C4C9709C8EC0FED462222F20D059D315",
-    "url": "https://looyeii.github.io/study/course-3.2.1-to-3.3.0.patch",
-    "sha256": "5E5E0F4DE1CC9789926C2E1A1087BD2620EE7A1CF83369D920DFB2F8C43615EA",
-    "size": 38478918
+    "fromCode": 61,
+    "fromSha256": "43DC5A60187BCE9549ED0844A8FA3844D226F92AFAA71343AE2AF9F95849664A",
+    "url": "https://looyeii.github.io/study/course-3.3.0-to-3.3.2.patch",
+    "sha256": "ACFFAAD2FEC1D199A14FE6276C173116320971A285EDD2FD113455F60B42F76F",
+    "size": 240758
   }
 }
