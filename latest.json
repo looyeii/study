@@ -1,15 +1,15 @@
 {
-  "versionCode": 66,
-  "versionName": "3.4.0",
-  "url": "https://looyeii.github.io/study/course-3.4.0.apk",
-  "description": "优化离线识别和本地导题，更新生理学和遗传学课程资源。",
-  "sha256": "F086A9EF161DA8398D5ABFE48F8A0B0C219A4BC0A3B264E3C69E1C5C6376009D",
+  "versionCode": 67,
+  "versionName": "3.4.1",
+  "url": "https://looyeii.github.io/study/course-3.4.1.apk",
+  "description": "更新生理学题库。",
+  "sha256": "9ECFFB7D5878178A5B5701BE9123F6F7339F6972FCF0BDDA48FB8A7D68D9FF07",
   "size": 72347446,
   "delta": {
-    "fromCode": 65,
-    "fromSha256": "A0C677F501C24936FB1EBCBB79C642642464F30A58AF7471F072CE0AECC77542",
-    "url": "https://looyeii.github.io/study/course-3.3.4-to-3.4.0.patch",
-    "sha256": "1CF0B1026282016D54FDD1F1A368ECF3CD96E3F5750B2356319E5FFF4634B7DC",
-    "size": 226707
+    "fromCode": 66,
+    "fromSha256": "F086A9EF161DA8398D5ABFE48F8A0B0C219A4BC0A3B264E3C69E1C5C6376009D",
+    "url": "https://looyeii.github.io/study/course-3.4.0-to-3.4.1.patch",
+    "sha256": "35EBCDB4EB7CDC567F675C9817740C717F7096B1A680F2AF11C83B3A2F74B885",
+    "size": 177217
   }
 }
