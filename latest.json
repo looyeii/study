@@ -1,15 +1,52 @@
 {
-  "versionCode": 68,
-  "versionName": "3.4.2",
-  "url": "https://looyeii.github.io/study/course-3.4.2.apk",
-  "description": "优化离线模型管理、题目识别和导入进度显示。",
-  "sha256": "F3D3DC7BE9999E526FA3F1807C562340DE2FD618DEEFA6D0127CF7A7F41FBCFE",
+  "versionCode": 69,
+  "versionName": "3.4.3",
+  "url": "https://looyeii.github.io/study/course-3.4.3.apk",
+  "description": "支持最近五个版本直升更新，补丁不可用时下载完整安装包。",
+  "sha256": "F1E2EBADF68746FFE8CE7F3ED670C882D462778263CBFCD5E199A57496122E13",
   "size": 72355638,
+  "deltas": [
+    {
+      "fromCode": 68,
+      "fromSha256": "F3D3DC7BE9999E526FA3F1807C562340DE2FD618DEEFA6D0127CF7A7F41FBCFE",
+      "url": "https://looyeii.github.io/study/course-3.4.2-to-3.4.3.patch",
+      "sha256": "956835BE58E0759CBA3853E51FABB6F8D627D98A00966710AA35F17D426D896A",
+      "size": 177535
+    },
+    {
+      "fromCode": 67,
+      "fromSha256": "9ECFFB7D5878178A5B5701BE9123F6F7339F6972FCF0BDDA48FB8A7D68D9FF07",
+      "url": "https://looyeii.github.io/study/course-3.4.1-to-3.4.3.patch",
+      "sha256": "E10C3C1FDEA86EB03EC69140CF74D353BC14D5E7CF542210386073047DAF5584",
+      "size": 251438
+    },
+    {
+      "fromCode": 66,
+      "fromSha256": "F086A9EF161DA8398D5ABFE48F8A0B0C219A4BC0A3B264E3C69E1C5C6376009D",
+      "url": "https://looyeii.github.io/study/course-3.4.0-to-3.4.3.patch",
+      "sha256": "3BA35A8CA40A0C0A4DB2CBF47105D025A48B67CEFE0CE3B464D91E0534939F01",
+      "size": 251430
+    },
+    {
+      "fromCode": 65,
+      "fromSha256": "A0C677F501C24936FB1EBCBB79C642642464F30A58AF7471F072CE0AECC77542",
+      "url": "https://looyeii.github.io/study/course-3.3.4-to-3.4.3.patch",
+      "sha256": "AA624B6F49F58EC96DA4E7D083E1F540C5CBA8754E5ECF8ECA39011876E3F304",
+      "size": 253320
+    },
+    {
+      "fromCode": 63,
+      "fromSha256": "30C23C4BF44F65ABE3645216AC3D4F63877047526359AA3729A14FBF22D88FF3",
+      "url": "https://looyeii.github.io/study/course-3.3.2-to-3.4.3.patch",
+      "sha256": "55796E5FDB1ED3FBECCA556E0C7D0958B96A4C7F08DBCFFA60AB613C042B993F",
+      "size": 299137
+    }
+  ],
   "delta": {
-    "fromCode": 67,
-    "fromSha256": "9ECFFB7D5878178A5B5701BE9123F6F7339F6972FCF0BDDA48FB8A7D68D9FF07",
-    "url": "https://looyeii.github.io/study/course-3.4.1-to-3.4.2.patch",
-    "sha256": "ADFAACCD4DACCE1748A3AD4F617EDAEC15E2A7C09C2F6DBD8D546D61D5758DB5",
-    "size": 251224
+    "fromCode": 68,
+    "fromSha256": "F3D3DC7BE9999E526FA3F1807C562340DE2FD618DEEFA6D0127CF7A7F41FBCFE",
+    "url": "https://looyeii.github.io/study/course-3.4.2-to-3.4.3.patch",
+    "sha256": "956835BE58E0759CBA3853E51FABB6F8D627D98A00966710AA35F17D426D896A",
+    "size": 177535
   }
 }
