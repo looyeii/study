@@ -1,52 +1,52 @@
 {
-  "versionCode": 71,
-  "versionName": "4.0.0",
-  "url": "https://looyeii.github.io/study/course-4.0.0.apk",
-  "description": "新增局部解剖学 39 题三维图解，支持详细图解左右滑动翻页与极简关闭按钮，支持复习清单页面左右滑动切题。",
-  "sha256": "839236BFB2063EDC800B880609921327675FB986420DB73137913D9886823B48",
-  "size": 72376118,
+  "versionCode": 72,
+  "versionName": "4.1.0",
+  "url": "https://looyeii.github.io/study/course-4.1.0.apk",
+  "description": "医学遗传学题库制式与生理学、医学心理学对齐（新增直接/乱序刷题、背题模式、题型筛选与一键重做），并将做题进度饼图升级为全题库自动挂载机制。",
+  "sha256": "C7C0624CD2D5974B946BBDB1B5F8BFE412F94AB59AE04F75225D14CFD13C4589",
+  "size": 84762355,
   "deltas": [
+    {
+      "fromCode": 71,
+      "fromSha256": "839236BFB2063EDC800B880609921327675FB986420DB73137913D9886823B48",
+      "url": "https://looyeii.github.io/study/course-4.0.0-to-4.1.0.patch",
+      "sha256": "B5974932950A2B7B130A1B72A1DF90490A8F173048107384B7181DAA2432D454",
+      "size": 12642918
+    },
     {
       "fromCode": 69,
       "fromSha256": "F1E2EBADF68746FFE8CE7F3ED670C882D462778263CBFCD5E199A57496122E13",
-      "url": "https://looyeii.github.io/study/course-3.4.3-to-4.0.0.patch",
-      "sha256": "A1CDBDF8D57ACA9B3AAC9A3909DF14B481150FB423975CF14934F0A3D44A065E",
-      "size": 197688
+      "url": "https://looyeii.github.io/study/course-3.4.3-to-4.1.0.patch",
+      "sha256": "EBDF3C9CD13EB29773F930FF104BA8E07EC835C31C393FED167CA0EE9DE58165",
+      "size": 12644673
     },
     {
       "fromCode": 68,
       "fromSha256": "F3D3DC7BE9999E526FA3F1807C562340DE2FD618DEEFA6D0127CF7A7F41FBCFE",
-      "url": "https://looyeii.github.io/study/course-3.4.2-to-4.0.0.patch",
-      "sha256": "44FFBF0826C2948F331E9C003E37B379BD37E0963AFC119DE77C25B279423C19",
-      "size": 197699
+      "url": "https://looyeii.github.io/study/course-3.4.2-to-4.1.0.patch",
+      "sha256": "6FE4902FA23580688EE083F2DA290962AEBFB672CEAAF4E04F811129F4CDCBEA",
+      "size": 12644683
     },
     {
       "fromCode": 67,
       "fromSha256": "9ECFFB7D5878178A5B5701BE9123F6F7339F6972FCF0BDDA48FB8A7D68D9FF07",
-      "url": "https://looyeii.github.io/study/course-3.4.1-to-4.0.0.patch",
-      "sha256": "1EC51564495AB7D4263B2FB35C2055BA58B39469F241EC47E3232689A43BCFF5",
-      "size": 271581
+      "url": "https://looyeii.github.io/study/course-3.4.1-to-4.1.0.patch",
+      "sha256": "D37849B12191ED96688F6B0594E0EEF0799A3147DE02E5AD9149E3E81D35B45E",
+      "size": 12685184
     },
     {
       "fromCode": 66,
       "fromSha256": "F086A9EF161DA8398D5ABFE48F8A0B0C219A4BC0A3B264E3C69E1C5C6376009D",
-      "url": "https://looyeii.github.io/study/course-3.4.0-to-4.0.0.patch",
-      "sha256": "792571D3F8E4DD09C959CB6DE823C97474816E3E65396514493AABDCE46B8153",
-      "size": 271567
-    },
-    {
-      "fromCode": 65,
-      "fromSha256": "A0C677F501C24936FB1EBCBB79C642642464F30A58AF7471F072CE0AECC77542",
-      "url": "https://looyeii.github.io/study/course-3.3.4-to-4.0.0.patch",
-      "sha256": "4CA73C7B31A4C9C94327DE6E821C1F7BD2BC9768EDF942E66A1360CA2C67E599",
-      "size": 273730
+      "url": "https://looyeii.github.io/study/course-3.4.0-to-4.1.0.patch",
+      "sha256": "BFBDEE7DB8608CD26DEC55CA6A8F918106F79C2E7C04EEA1B724634170A45A78",
+      "size": 12685169
     }
   ],
   "delta": {
-    "fromCode": 69,
-    "fromSha256": "F1E2EBADF68746FFE8CE7F3ED670C882D462778263CBFCD5E199A57496122E13",
-    "url": "https://looyeii.github.io/study/course-3.4.3-to-4.0.0.patch",
-    "sha256": "A1CDBDF8D57ACA9B3AAC9A3909DF14B481150FB423975CF14934F0A3D44A065E",
-    "size": 197688
+    "fromCode": 71,
+    "fromSha256": "839236BFB2063EDC800B880609921327675FB986420DB73137913D9886823B48",
+    "url": "https://looyeii.github.io/study/course-4.0.0-to-4.1.0.patch",
+    "sha256": "B5974932950A2B7B130A1B72A1DF90490A8F173048107384B7181DAA2432D454",
+    "size": 12642918
   }
 }
